@@ -1,0 +1,20 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/.env
+
+# Base vectorielle (générée par l'ingestion, ne pas versionner)
+backend/data/chroma/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Claude Code (paramètres locaux propres à chaque machine)
+.claude/settings.local.json
+
+# Divers
+.DS_Store
+*.log
+nohup.out
